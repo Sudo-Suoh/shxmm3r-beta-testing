@@ -22,6 +22,7 @@ betaupdate() {
 	rm -rf /mnt/root/noarch/usr/sbin/sh1mmer_main.sh
 	downloadfile "sh1mmer_main.sh"
 	sudo cp "${pwd2}/sh1mmer_main.sh" "/mnt/root/noarch/usr/sbin/sh1mmer_main.sh"
+    sudo umount ${p}1
 }
 revert() {
 	pwd2=$(pwd)
